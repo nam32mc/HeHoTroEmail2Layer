@@ -1,0 +1,40 @@
+# Python / Virtualenv
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Secrets & Local Environment
+.env
+*.env.local
+
+# Databases, Logs & Feedback CSVs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+v6_pure_feedback_log.csv
+eval_results.txt
+
+# Raw / Processed Datasets & Model Weights (too large for Git)
+DataLayer1/
+DataLayer2/
+Nhanh2Wild/
+processed_data/
+wild_test/
+models/
+saved_model_*/
+results_l2_*/
+logs_l2_*/
+*.pkl
+*.joblib
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.csv
+*.parquet
+*.pdf
